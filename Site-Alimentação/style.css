@@ -1,0 +1,105 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #fff;
+    color: #2e7d32;
+    scroll-behavior: smooth;
+}
+
+/* Tela inicial */
+#inicio {
+    background: linear-gradient(135deg, #f0932b, #ffbe76);
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+#inicio h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+#inicio p {
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin-bottom: 40px;
+}
+
+/* Botões */
+.btn-group { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.btn {
+    background: white;
+    color: #f0932b;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover { background: #f0932b; color: white; }
+
+/* Seções */
+main { max-width: 900px; margin: auto; padding: 50px 20px; }
+section { margin-bottom: 50px; }
+h2 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    color: #f0932b;
+    border-bottom: 4px solid #f0932b;
+    padding-bottom: 6px;
+    width: fit-content;
+}
+
+/* Mascote */
+#mascote-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 140px;
+    cursor: pointer;
+}
+#mascote-img {
+    width: 100%;
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+#mascote-img:hover { transform: rotate(5deg) scale(1.05); }
+
+#baloon {
+    position: absolute;
+    bottom: 130px;
+    right: 0;
+    background: white;
+    padding: 12px 15px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    width: 200px;
+    font-weight: 600;
+    color: #f0932b;
+    font-size: 0.9rem;
+}
+
+/* Botão topo */
+#btn-topo {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px 15px;
+    background: #f0932b;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    font-size: 1.2rem;
+}
